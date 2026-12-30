@@ -149,6 +149,7 @@ Skills are not MCP servers and not tools. MCP defines how an agent connects to e
 - [test-driven-development](https://github.com/obra/superpowers/tree/main/skills/test-driven-development) - Use when implementing any feature or bugfix, before writing implementation code.
 - [using-git-worktrees](https://github.com/obra/superpowers/blob/main/skills/using-git-worktrees/) - Creates isolated git worktrees with smart directory selection and safety verification.
 - [Webapp Testing](./webapp-testing/) - Tests local web applications using Playwright for verifying frontend functionality, debugging UI behavior, and capturing screenshots.
+- [chronovm-swarm](https://github.com/apenugon/chronovm/tree/main/skills/chronovm-swarm) - Runs parallel coding-agent swarms, untrusted code execution, 3-way workspace merges, and sub-millisecond Wasm isolates on bare-metal Linux 6.12 KVM microVMs via hosted MCP (`https://chronovm.com/mcp`) or Python/TypeScript SDKs.
 
 ### Data & Analysis
 
